@@ -1,0 +1,5 @@
+src/*.o
+src/pi_fm_rds
+src/rds_wav
+src/rds_strings_test
+__pycache__/
